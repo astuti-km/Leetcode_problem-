@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0147-insertion-sort-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0148-sort-list) |
+| [0206-reverse-linked-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/astuti-km/Leetcode_problem-/tree/master/0705-design-hashset) |
 ## Enumeration
 |  |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/astuti-km/Leetcode_problem-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/astuti-km/Leetcode_problem-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/astuti-km/Leetcode_problem-/tree/master/0342-power-of-four) |
