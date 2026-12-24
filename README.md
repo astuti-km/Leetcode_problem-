@@ -421,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/astuti-km/Leetcode_problem-/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/astuti-km/Leetcode_problem-/tree/master/0232-implement-queue-using-stacks) |
 | [0705-design-hashset](https://github.com/astuti-km/Leetcode_problem-/tree/master/0705-design-hashset) |
 ## Hash Function
 |  |
@@ -455,8 +456,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0143-reorder-list) |
 | [0225-implement-stack-using-queues](https://github.com/astuti-km/Leetcode_problem-/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/astuti-km/Leetcode_problem-/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/astuti-km/Leetcode_problem-/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/astuti-km/Leetcode_problem-/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
