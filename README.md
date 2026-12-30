@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/astuti-km/Leetcode_problem-/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0707-design-linked-list) |
 ## Enumeration
 |  |
 | ------- |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/astuti-km/Leetcode_problem-/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/astuti-km/Leetcode_problem-/tree/master/0232-implement-queue-using-stacks) |
 | [0705-design-hashset](https://github.com/astuti-km/Leetcode_problem-/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/astuti-km/Leetcode_problem-/tree/master/0707-design-linked-list) |
 ## Hash Function
 |  |
 | ------- |
